@@ -1,0 +1,20 @@
+{
+  "name": "smart-equation-editor",
+  "version": "1.0.0",
+  "description": "Smart Math & Chemistry Editor with AI",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "katex": "^0.16.9",
+    "mathjax": "^3.2.2",
+    "jspdf": "^2.5.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
+
